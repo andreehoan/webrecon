@@ -1,0 +1,32 @@
+node_modules/
+
+# runtime state / logs / local output (per-machine, not source)
+*.log
+*.state.json
+*.cawatch.state.json
+debug.log
+
+# your live watch configs + harvested target assets — keep these local
+targets/
+dump/
+_src/
+*.dump/
+
+# your own HTTP adapter (copy from adapters/*.example.mjs, then wire WR_HTTP_ADAPTER)
+adapters/node-tls-client.mjs
+
+# API keys / secrets — never commit
+.secrets/
+*.key
+*webhook*.json
+.env
+.env.*
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# backups
+*.bak
+*.bak.*

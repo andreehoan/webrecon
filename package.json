@@ -1,0 +1,28 @@
+{
+  "name": "web-re-toolkit",
+  "version": "0.1.0",
+  "description": "Request-based website reconnaissance — passive CT-log subdomain discovery, JS-bundle endpoint harvesting, CDN origin unmasking, path probing, secret scanning, auth/BOLA matrix, change monitoring. Transport-only (no browser). Bring your own browser-TLS client.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "wr": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node cli.mjs get https://example.com --head"
+  },
+  "keywords": [
+    "reconnaissance",
+    "recon",
+    "bug-bounty",
+    "osint",
+    "subdomain-enumeration",
+    "attack-surface",
+    "security",
+    "tls-fingerprint",
+    "cli"
+  ]
+}
